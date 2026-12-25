@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="411 459 1525 171"><title>anko company</title>
+<g fill="none" stroke="#111" stroke-width="10">
+<ellipse cx="456" cy="546" rx="39" ry="40"/><circle cx="1169.5" cy="546" r="40"/><ellipse cx="1493.6" cy="546" rx="38.6" ry="40"/><ellipse cx="1627.6" cy="546" rx="38.6" ry="40"/>
+<path d="M495 503v87M700 460v130M1455 503v125M1666 503v87"/>
+<path d="M567 503v87M567 538a31.75 32 0 0 1 63.5 0v52M1737 503v87M1737 538a31.5 32 0 0 1 63 0v52"/>
+<path d="M1272 503v87M1272 540a29 34 0 0 1 58 0v50M1330 540a28 34 0 0 1 56 0v50"/>
+<path d="M1076.1 517.9A39.8 39.8 0 1 0 1076.1 574.1"/>
+<ellipse cx="859.1" cy="542.1" rx="39.0" ry="50.4" transform="rotate(38.3 859.1 542.1)" stroke-width="6.4"/><path d="M829.8 566 844.6 554.8" stroke-width="3.2"/>
+</g>
+<path fill="#111" d="M750 503h13.5L703 561.5V549zM715 548.5l7.5-7.5L768 590h-12.5zM1923.5 503h11L1881.700 628h-11zM1850.5 503h11.5l31.5 73-5.700 14z"/>
+</svg>
